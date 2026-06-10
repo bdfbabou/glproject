@@ -1,0 +1,17 @@
+
+{
+  "placeholderImages": [
+    {
+      "id": "hero-reflection",
+      "description": "A calm lake reflecting the sky at dusk",
+      "imageUrl": "https://picsum.photos/seed/innerecho1/1200/800",
+      "imageHint": "calm reflection"
+    },
+    {
+      "id": "serene-nature",
+      "description": "Soft mist rolling over blue mountains",
+      "imageUrl": "https://picsum.photos/seed/innerecho2/800/600",
+      "imageHint": "serene mountains"
+    }
+  ]
+}
